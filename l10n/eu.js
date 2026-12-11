@@ -37,6 +37,7 @@ OC.L10N.register(
     "Reshare" : "Birpartekatu",
     "Files" : "Fitxategiak",
     "PDF" : "PDF",
+    "Schedule" : "Programazioa",
     "Daily" : "Egunero",
     "Weekly" : "Astero",
     "Monthly" : "Hilabetero",
