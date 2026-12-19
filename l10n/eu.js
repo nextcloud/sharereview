@@ -30,6 +30,7 @@ OC.L10N.register(
     "Federation" : "Federazioa",
     "E-mail" : "E-posta",
     "Link" : "Esteka",
+    "User group" : "Erabiltzaile-taldea",
     "User" : "Erabiltzailea",
     "None" : "Bat ere ez",
     "Group" : "Taldea",
