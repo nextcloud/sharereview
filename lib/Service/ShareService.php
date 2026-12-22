@@ -314,8 +314,12 @@ class ShareService {
 	private function getAppShares(): array {
 		$formated = [];
 		foreach ($this->getRegisteredSources() as $appId => $app) {
-			foreach ($app->getShares() as $share) {
-				$formated[] = $share + ['app' => $appId];
+			try {
+				foreach ($app->getShares() as $share) {
+					$formated[] = $share + ['app' => $appId];
+				}
+			} catch (\Throwable $e) {
+				$this->logger->error('Could not get shares from data source ' . $appId, ['exception' => $e]);
 			}
 		}
 		return $formated;
