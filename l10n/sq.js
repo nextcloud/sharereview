@@ -23,6 +23,7 @@ OC.L10N.register(
     "Manage" : "Menaxho",
     "Password protected" : "Mbrojtur me fjalëkalim",
     "Deck" : "Shto paisjen U2F",
+    "Team" : "Ekip",
     "Federation" : "Federim",
     "E-mail" : "E-mail",
     "Link" : "Lidhje",

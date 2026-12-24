@@ -17,6 +17,7 @@ OC.L10N.register(
     "Manage" : "Administrar",
     "Password protected" : "Protegido con contraseña",
     "Deck" : "Deck",
+    "Team" : "Equipo",
     "Federation" : "Federación",
     "E-mail" : "Correo electrónico",
     "Link" : "Liga",

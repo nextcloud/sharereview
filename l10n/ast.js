@@ -27,6 +27,7 @@ OC.L10N.register(
     "User" : "Usuariu",
     "None" : "Nada",
     "Group" : "Grupu",
+    "Other" : "Otra",
     "Reshare" : "Volver compartir",
     "Files" : "Ficheros",
     "PDF" : "PDF",

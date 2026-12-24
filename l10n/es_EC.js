@@ -26,6 +26,7 @@ OC.L10N.register(
     "Password protected" : "Protegido con contraseña",
     "Deck" : "Deck",
     "Talk room" : "Sala de chat",
+    "Team" : "Equipo",
     "Federation" : "Federación",
     "Link" : "Liga",
     "User" : "Usuario",
