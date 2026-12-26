@@ -21,6 +21,7 @@ OC.L10N.register(
     "Manage" : "ניהול",
     "Password protected" : "מוגן בססמה",
     "Deck" : "חפיסה",
+    "Team" : "צוות",
     "Federation" : "איגוד",
     "E-mail" : "דוא״ל",
     "Link" : "קישור",

@@ -11,6 +11,7 @@ OC.L10N.register(
     "Showing 0 to 0 of 0 entries" : "Đang xem 0 đến 0 của 0 mục",
     "App" : "Ứng dụng",
     "Type" : "Loại",
+    "Permissions" : "Quyền",
     "Time" : "Thời gian",
     "Action" : "Hành động",
     "Select all" : "Chọn tất cả",
