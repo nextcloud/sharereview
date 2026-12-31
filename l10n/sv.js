@@ -3,7 +3,7 @@ OC.L10N.register(
     {
     "Delete" : "Ta bort",
     "Are you sure?" : "Är du säker?",
-    "The share will be deleted!" : "Delningen kommer att raderas!",
+    "The share will be deleted!" : "Delningen kommer att tas bort!",
     "All Shares" : "Alla delningar",
     "New Shares" : "Nya delningar",
     "Confirm reviewed" : "Bekräfta som granskad",
@@ -32,7 +32,7 @@ OC.L10N.register(
     "Time" : "Tid",
     "Action" : "Åtgärd",
     "Select all" : "Välj alla",
-    "Read" : "Läs",
+    "Read" : "Läsa",
     "Update" : "Uppdatera",
     "Create" : "Skapa",
     "Re-share" : "Dela vidare",
